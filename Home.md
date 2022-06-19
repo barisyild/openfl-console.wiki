@@ -55,7 +55,7 @@ Cc.config.commandLineAllowed = true // Enables full commandLine features
 Cc.config.tracing = true; // also send traces to flash's normal trace()
 Cc.config.maxLines = 2000; // change maximum log lines to 2000, default is 1000
 
-Cc.startOnStage(this); // finally start with these config
+Cc.startOnStage(""); // finally start with these config
 ```
 
 ----
